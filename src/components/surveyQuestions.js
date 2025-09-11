@@ -348,8 +348,9 @@ export const templateSurveyQuestions = [
     {
         id: "Q3A_ACCOMPAGNATEURS",
         text: "Où avez-vous stationné votre véhicule ?",
-        note: "Utiliser le plan pour aider l'enquêté à répondre si besoin",
         type: 'singleChoice',
+        image: '/plan.png',
+        imageAlt: 'Plan de la gare de Landerneau montrant les zones de stationnement',
         options: [
             { id: 1, text: "Sur le parking gare parvis", next: "Q4_ACCOMPAGNATEURS" },
             { id: 2, text: "Sur le parking gare Sud", next: "Q4_ACCOMPAGNATEURS" },
